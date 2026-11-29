@@ -208,7 +208,7 @@
                 "open_issues": 46,
                 "owner": "tianweiy",
                 "repo": "CausVid",
-                "stars": 1454,
+                "stars": 1453,
                 "topics": []
               },
               "first_seen": "2026-08-28T14:29:44.826Z"
@@ -229,7 +229,7 @@
                 "open_issues": 36,
                 "owner": "thu-ml",
                 "repo": "Causal-Forcing",
-                "stars": 1037,
+                "stars": 1038,
                 "topics": [
                   "auto-regressive-diffusion-model",
                   "autoregressive-models",
@@ -268,7 +268,7 @@
                 "open_issues": 36,
                 "owner": "thu-ml",
                 "repo": "Causal-Forcing",
-                "stars": 1037,
+                "stars": 1038,
                 "topics": [
                   "auto-regressive-diffusion-model",
                   "autoregressive-models",
@@ -453,7 +453,7 @@
                 "open_issues": 499,
                 "owner": "lllyasviel",
                 "repo": "FramePack",
-                "stars": 17409,
+                "stars": 17407,
                 "topics": []
               },
               "first_seen": "2026-08-28T14:29:44.826Z"
@@ -474,7 +474,7 @@
                 "open_issues": 1,
                 "owner": "NVlabs",
                 "repo": "LongLive",
-                "stars": 2935,
+                "stars": 2941,
                 "topics": [
                   "agent",
                   "infra",
@@ -1043,10 +1043,10 @@
             "language": "Python",
             "license": "NOASSERTION",
             "last_commit": "2026-01-29T05:21:27Z",
-            "open_issues": 405,
+            "open_issues": 406,
             "owner": "SkyworkAI",
             "repo": "SkyReels-V2",
-            "stars": 7852,
+            "stars": 7853,
             "topics": []
           },
           "first_seen": "2026-08-28T14:29:44.826Z"
@@ -1067,7 +1067,7 @@
             "open_issues": 49,
             "owner": "SandAI-org",
             "repo": "MAGI-1",
-            "stars": 3832,
+            "stars": 3835,
             "topics": [
               "autoregressive",
               "diffusion-models",
@@ -1165,7 +1165,7 @@
             "open_issues": 47,
             "owner": "SkyworkAI",
             "repo": "Matrix-Game",
-            "stars": 2999,
+            "stars": 3004,
             "topics": [
               "genie",
               "interactive-video",
@@ -1195,7 +1195,7 @@
             "open_issues": 42,
             "owner": "Robbyant",
             "repo": "lingbot-world",
-            "stars": 4596,
+            "stars": 4598,
             "topics": [
               "aigc",
               "image-to-video",
@@ -1222,7 +1222,7 @@
             "open_issues": 47,
             "owner": "SkyworkAI",
             "repo": "Matrix-Game",
-            "stars": 2999,
+            "stars": 3004,
             "topics": [
               "genie",
               "interactive-video",
@@ -1360,7 +1360,7 @@
             "open_issues": 0,
             "owner": "amap-cvlab",
             "repo": "ABot-World",
-            "stars": 2512,
+            "stars": 2556,
             "topics": [
               "abot-world",
               "worldmodel"
@@ -1384,7 +1384,7 @@
             "open_issues": 6,
             "owner": "inspatio",
             "repo": "inspatio-world",
-            "stars": 1045,
+            "stars": 1046,
             "topics": []
           },
           "first_seen": "2026-08-28T14:29:44.826Z"
@@ -1507,7 +1507,7 @@
             "open_issues": 47,
             "owner": "Alibaba-Quark",
             "repo": "LiveAvatar",
-            "stars": 2542,
+            "stars": 2544,
             "topics": []
           },
           "first_seen": "2026-08-28T14:29:44.826Z"
@@ -1570,7 +1570,7 @@
             "open_issues": 15,
             "owner": "TaekyungKi",
             "repo": "AvatarForcing",
-            "stars": 381,
+            "stars": 382,
             "topics": []
           },
           "first_seen": "2026-08-28T14:29:44.826Z"
@@ -1811,7 +1811,7 @@
             "open_issues": 10,
             "owner": "amap-cvlab",
             "repo": "ABot-PhysWorld",
-            "stars": 374,
+            "stars": 375,
             "topics": []
           },
           "first_seen": "2026-08-28T14:29:44.826Z"
@@ -1975,7 +1975,7 @@
             "open_issues": 2,
             "owner": "umair1221",
             "repo": "WorldCache",
-            "stars": 27,
+            "stars": 28,
             "topics": []
           },
           "first_seen": "2026-08-28T14:29:44.826Z"
@@ -1985,7 +1985,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-28T10:43:49.878Z",
+    "last_updated": "2026-11-29T10:47:57.209Z",
     "original_repository_info": {
       "archived": false,
       "description": "A Curated List of Awesome Video World Models with AR Diffusion: Covering Algorithms, Applications, and Infrastructure, Aimed at Serving as a Comprehensive Resource for Researchers, Practitioners, and Enthusiasts.",
