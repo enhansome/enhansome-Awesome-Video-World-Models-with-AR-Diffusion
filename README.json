@@ -19,7 +19,7 @@
             "open_issues": 74,
             "owner": "jy0205",
             "repo": "Pyramid-Flow",
-            "stars": 3215,
+            "stars": 3216,
             "topics": [
               "diffusion-models",
               "flow-matching",
@@ -44,7 +44,7 @@
             "open_issues": 55,
             "owner": "PKU-YuanGroup",
             "repo": "Helios",
-            "stars": 2291,
+            "stars": 2289,
             "topics": [
               "acceleration",
               "diffusion",
@@ -187,7 +187,7 @@
                 "open_issues": 66,
                 "owner": "guandeh17",
                 "repo": "Self-Forcing",
-                "stars": 3574,
+                "stars": 3573,
                 "topics": []
               },
               "first_seen": "2026-08-28T14:29:44.826Z"
@@ -229,7 +229,7 @@
                 "open_issues": 36,
                 "owner": "thu-ml",
                 "repo": "Causal-Forcing",
-                "stars": 1039,
+                "stars": 1040,
                 "topics": [
                   "auto-regressive-diffusion-model",
                   "autoregressive-models",
@@ -268,7 +268,7 @@
                 "open_issues": 36,
                 "owner": "thu-ml",
                 "repo": "Causal-Forcing",
-                "stars": 1039,
+                "stars": 1040,
                 "topics": [
                   "auto-regressive-diffusion-model",
                   "autoregressive-models",
@@ -335,7 +335,7 @@
                 "open_issues": 2,
                 "owner": "Sphere-AI-Lab",
                 "repo": "diagdistill",
-                "stars": 133,
+                "stars": 131,
                 "topics": []
               },
               "first_seen": "2026-08-28T14:29:44.826Z"
@@ -377,7 +377,7 @@
                 "open_issues": 7,
                 "owner": "franklinz233",
                 "repo": "Astrolabe",
-                "stars": 158,
+                "stars": 157,
                 "topics": []
               },
               "first_seen": "2026-08-28T14:29:44.826Z"
@@ -398,7 +398,7 @@
                 "open_issues": 0,
                 "owner": "mvp-ai-lab",
                 "repo": "RAVEN",
-                "stars": 153,
+                "stars": 154,
                 "topics": []
               },
               "first_seen": "2026-08-28T14:29:44.826Z"
@@ -419,7 +419,7 @@
                 "open_issues": 1,
                 "owner": "XingtongGe",
                 "repo": "Salt",
-                "stars": 26,
+                "stars": 25,
                 "topics": []
               },
               "first_seen": "2026-08-28T14:29:44.826Z"
@@ -453,7 +453,7 @@
                 "open_issues": 499,
                 "owner": "lllyasviel",
                 "repo": "FramePack",
-                "stars": 17407,
+                "stars": 17409,
                 "topics": []
               },
               "first_seen": "2026-08-28T14:29:44.826Z"
@@ -474,7 +474,7 @@
                 "open_issues": 1,
                 "owner": "NVlabs",
                 "repo": "LongLive",
-                "stars": 2948,
+                "stars": 2953,
                 "topics": [
                   "agent",
                   "infra",
@@ -533,7 +533,7 @@
                 "open_issues": 7,
                 "owner": "justincui03",
                 "repo": "Self-Forcing-Plus-Plus",
-                "stars": 273,
+                "stars": 272,
                 "topics": []
               },
               "first_seen": "2026-08-28T14:29:44.826Z"
@@ -554,7 +554,7 @@
                 "open_issues": 4,
                 "owner": "AlayaLab",
                 "repo": "PackForcing",
-                "stars": 211,
+                "stars": 209,
                 "topics": []
               },
               "first_seen": "2026-08-28T14:29:44.826Z"
@@ -575,7 +575,7 @@
                 "open_issues": 0,
                 "owner": "KlingAIResearch",
                 "repo": "ShotStream",
-                "stars": 186,
+                "stars": 185,
                 "topics": [
                   "efficient-causal-architecture",
                   "interactive-storytelling",
@@ -600,7 +600,7 @@
                 "open_issues": 7,
                 "owner": "cvlab-kaist",
                 "repo": "DeepForcing",
-                "stars": 156,
+                "stars": 155,
                 "topics": []
               },
               "first_seen": "2026-08-28T14:29:44.826Z"
@@ -870,7 +870,7 @@
                 "open_issues": 2,
                 "owner": "TIGER-AI-Lab",
                 "repo": "Context-Forcing",
-                "stars": 124,
+                "stars": 123,
                 "topics": [
                   "videogen"
                 ]
@@ -914,7 +914,7 @@
                 "open_issues": 1,
                 "owner": "H-EmbodVis",
                 "repo": "HyDRA",
-                "stars": 291,
+                "stars": 290,
                 "topics": [
                   "video-generation",
                   "world-models",
@@ -1043,10 +1043,10 @@
             "language": "Python",
             "license": "NOASSERTION",
             "last_commit": "2026-01-29T05:21:27Z",
-            "open_issues": 406,
+            "open_issues": 407,
             "owner": "SkyworkAI",
             "repo": "SkyReels-V2",
-            "stars": 7855,
+            "stars": 7858,
             "topics": []
           },
           "first_seen": "2026-08-28T14:29:44.826Z"
@@ -1092,7 +1092,7 @@
             "open_issues": 74,
             "owner": "jy0205",
             "repo": "Pyramid-Flow",
-            "stars": 3215,
+            "stars": 3216,
             "topics": [
               "diffusion-models",
               "flow-matching",
@@ -1117,7 +1117,7 @@
             "open_issues": 55,
             "owner": "PKU-YuanGroup",
             "repo": "Helios",
-            "stars": 2291,
+            "stars": 2289,
             "topics": [
               "acceleration",
               "diffusion",
@@ -1165,7 +1165,7 @@
             "open_issues": 47,
             "owner": "SkyworkAI",
             "repo": "Matrix-Game",
-            "stars": 3007,
+            "stars": 3016,
             "topics": [
               "genie",
               "interactive-video",
@@ -1195,7 +1195,7 @@
             "open_issues": 42,
             "owner": "Robbyant",
             "repo": "lingbot-world",
-            "stars": 4598,
+            "stars": 4599,
             "topics": [
               "aigc",
               "image-to-video",
@@ -1222,7 +1222,7 @@
             "open_issues": 47,
             "owner": "SkyworkAI",
             "repo": "Matrix-Game",
-            "stars": 3007,
+            "stars": 3016,
             "topics": [
               "genie",
               "interactive-video",
@@ -1252,7 +1252,7 @@
             "open_issues": 29,
             "owner": "Tencent-Hunyuan",
             "repo": "HY-WorldPlay",
-            "stars": 1637,
+            "stars": 1636,
             "topics": [
               "3d",
               "hunyuan",
@@ -1281,7 +1281,7 @@
             "open_issues": 18,
             "owner": "stdstu12",
             "repo": "YUME",
-            "stars": 691,
+            "stars": 690,
             "topics": [
               "image-to-video",
               "interactive-generation",
@@ -1308,7 +1308,7 @@
             "open_issues": 8,
             "owner": "EternalEvan",
             "repo": "Astra",
-            "stars": 342,
+            "stars": 343,
             "topics": [
               "video-generation",
               "world-model"
@@ -1360,7 +1360,7 @@
             "open_issues": 0,
             "owner": "amap-cvlab",
             "repo": "ABot-World",
-            "stars": 2618,
+            "stars": 2627,
             "topics": [
               "abot-world",
               "worldmodel"
@@ -1384,7 +1384,7 @@
             "open_issues": 6,
             "owner": "inspatio",
             "repo": "inspatio-world",
-            "stars": 1046,
+            "stars": 1045,
             "topics": []
           },
           "first_seen": "2026-08-28T14:29:44.826Z"
@@ -1507,7 +1507,7 @@
             "open_issues": 47,
             "owner": "Alibaba-Quark",
             "repo": "LiveAvatar",
-            "stars": 2548,
+            "stars": 2550,
             "topics": []
           },
           "first_seen": "2026-08-28T14:29:44.826Z"
@@ -1528,7 +1528,7 @@
             "open_issues": 21,
             "owner": "Soul-AILab",
             "repo": "SoulX-FlashTalk",
-            "stars": 1580,
+            "stars": 1581,
             "topics": []
           },
           "first_seen": "2026-08-28T14:29:44.826Z"
@@ -1570,7 +1570,7 @@
             "open_issues": 15,
             "owner": "TaekyungKi",
             "repo": "AvatarForcing",
-            "stars": 382,
+            "stars": 381,
             "topics": []
           },
           "first_seen": "2026-08-28T14:29:44.826Z"
@@ -1591,7 +1591,7 @@
             "open_issues": 9,
             "owner": "GAIR-NLP",
             "repo": "LiveTalk",
-            "stars": 359,
+            "stars": 358,
             "topics": []
           },
           "first_seen": "2026-08-28T14:29:44.826Z"
@@ -1634,10 +1634,10 @@
             "language": "Python",
             "license": null,
             "last_commit": "2026-06-15T09:50:41Z",
-            "open_issues": 23,
+            "open_issues": 24,
             "owner": "Soul-AILab",
             "repo": "SoulX-LiveAct",
-            "stars": 1256,
+            "stars": 1257,
             "topics": []
           },
           "first_seen": "2026-08-28T14:29:44.826Z"
@@ -1658,7 +1658,7 @@
             "open_issues": 3,
             "owner": "liuwei283",
             "repo": "RealWonder",
-            "stars": 236,
+            "stars": 235,
             "topics": []
           },
           "first_seen": "2026-08-28T14:29:44.826Z"
@@ -1679,7 +1679,7 @@
             "open_issues": 11,
             "owner": "OmniForcing",
             "repo": "OmniForcing",
-            "stars": 203,
+            "stars": 202,
             "topics": []
           },
           "first_seen": "2026-08-28T14:29:44.826Z"
@@ -1769,7 +1769,7 @@
             "open_issues": 40,
             "owner": "dreamzero0",
             "repo": "dreamzero",
-            "stars": 2788,
+            "stars": 2790,
             "topics": []
           },
           "first_seen": "2026-08-28T14:29:44.826Z"
@@ -1811,7 +1811,7 @@
             "open_issues": 10,
             "owner": "amap-cvlab",
             "repo": "ABot-PhysWorld",
-            "stars": 375,
+            "stars": 374,
             "topics": []
           },
           "first_seen": "2026-08-28T14:29:44.826Z"
@@ -1880,7 +1880,7 @@
             "open_issues": 1,
             "owner": "csguoh",
             "repo": "DummyForcing",
-            "stars": 71,
+            "stars": 70,
             "topics": []
           },
           "first_seen": "2026-08-28T14:29:44.826Z"
@@ -1975,7 +1975,7 @@
             "open_issues": 2,
             "owner": "umair1221",
             "repo": "WorldCache",
-            "stars": 28,
+            "stars": 27,
             "topics": []
           },
           "first_seen": "2026-08-28T14:29:44.826Z"
@@ -1985,7 +1985,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-30T12:01:45.107Z",
+    "last_updated": "2026-12-01T19:43:00.053Z",
     "original_repository_info": {
       "archived": false,
       "description": "A Curated List of Awesome Video World Models with AR Diffusion: Covering Algorithms, Applications, and Infrastructure, Aimed at Serving as a Comprehensive Resource for Researchers, Practitioners, and Enthusiasts.",
