@@ -44,7 +44,7 @@
             "open_issues": 55,
             "owner": "PKU-YuanGroup",
             "repo": "Helios",
-            "stars": 2289,
+            "stars": 2290,
             "topics": [
               "acceleration",
               "diffusion",
@@ -86,7 +86,7 @@
             "open_issues": 6,
             "owner": "buoyancy99",
             "repo": "diffusion-forcing",
-            "stars": 1308,
+            "stars": 1309,
             "topics": []
           },
           "first_seen": "2026-08-28T14:29:44.826Z"
@@ -187,7 +187,7 @@
                 "open_issues": 66,
                 "owner": "guandeh17",
                 "repo": "Self-Forcing",
-                "stars": 3573,
+                "stars": 3574,
                 "topics": []
               },
               "first_seen": "2026-08-28T14:29:44.826Z"
@@ -229,7 +229,7 @@
                 "open_issues": 36,
                 "owner": "thu-ml",
                 "repo": "Causal-Forcing",
-                "stars": 1040,
+                "stars": 1041,
                 "topics": [
                   "auto-regressive-diffusion-model",
                   "autoregressive-models",
@@ -268,7 +268,7 @@
                 "open_issues": 36,
                 "owner": "thu-ml",
                 "repo": "Causal-Forcing",
-                "stars": 1040,
+                "stars": 1041,
                 "topics": [
                   "auto-regressive-diffusion-model",
                   "autoregressive-models",
@@ -453,7 +453,7 @@
                 "open_issues": 499,
                 "owner": "lllyasviel",
                 "repo": "FramePack",
-                "stars": 17409,
+                "stars": 17413,
                 "topics": []
               },
               "first_seen": "2026-08-28T14:29:44.826Z"
@@ -470,11 +470,11 @@
                 "id": 1062167576,
                 "language": "Python",
                 "license": "Apache-2.0",
-                "last_commit": "2026-11-26T16:45:30Z",
+                "last_commit": "2026-12-02T16:57:26Z",
                 "open_issues": 1,
                 "owner": "NVlabs",
                 "repo": "LongLive",
-                "stars": 2953,
+                "stars": 2956,
                 "topics": [
                   "agent",
                   "infra",
@@ -506,7 +506,7 @@
                 "open_issues": 15,
                 "owner": "TencentARC",
                 "repo": "RollingForcing",
-                "stars": 467,
+                "stars": 468,
                 "topics": [
                   "efficient-tuning",
                   "long-context",
@@ -1043,10 +1043,10 @@
             "language": "Python",
             "license": "NOASSERTION",
             "last_commit": "2026-01-29T05:21:27Z",
-            "open_issues": 407,
+            "open_issues": 409,
             "owner": "SkyworkAI",
             "repo": "SkyReels-V2",
-            "stars": 7858,
+            "stars": 7857,
             "topics": []
           },
           "first_seen": "2026-08-28T14:29:44.826Z"
@@ -1067,7 +1067,7 @@
             "open_issues": 49,
             "owner": "SandAI-org",
             "repo": "MAGI-1",
-            "stars": 3836,
+            "stars": 3839,
             "topics": [
               "autoregressive",
               "diffusion-models",
@@ -1117,7 +1117,7 @@
             "open_issues": 55,
             "owner": "PKU-YuanGroup",
             "repo": "Helios",
-            "stars": 2289,
+            "stars": 2290,
             "topics": [
               "acceleration",
               "diffusion",
@@ -1165,7 +1165,7 @@
             "open_issues": 47,
             "owner": "SkyworkAI",
             "repo": "Matrix-Game",
-            "stars": 3016,
+            "stars": 3020,
             "topics": [
               "genie",
               "interactive-video",
@@ -1222,7 +1222,7 @@
             "open_issues": 47,
             "owner": "SkyworkAI",
             "repo": "Matrix-Game",
-            "stars": 3016,
+            "stars": 3020,
             "topics": [
               "genie",
               "interactive-video",
@@ -1252,7 +1252,7 @@
             "open_issues": 29,
             "owner": "Tencent-Hunyuan",
             "repo": "HY-WorldPlay",
-            "stars": 1636,
+            "stars": 1638,
             "topics": [
               "3d",
               "hunyuan",
@@ -1360,7 +1360,7 @@
             "open_issues": 0,
             "owner": "amap-cvlab",
             "repo": "ABot-World",
-            "stars": 2627,
+            "stars": 2630,
             "topics": [
               "abot-world",
               "worldmodel"
@@ -1507,7 +1507,7 @@
             "open_issues": 47,
             "owner": "Alibaba-Quark",
             "repo": "LiveAvatar",
-            "stars": 2550,
+            "stars": 2552,
             "topics": []
           },
           "first_seen": "2026-08-28T14:29:44.826Z"
@@ -1528,7 +1528,7 @@
             "open_issues": 21,
             "owner": "Soul-AILab",
             "repo": "SoulX-FlashTalk",
-            "stars": 1581,
+            "stars": 1583,
             "topics": []
           },
           "first_seen": "2026-08-28T14:29:44.826Z"
@@ -1769,7 +1769,7 @@
             "open_issues": 40,
             "owner": "dreamzero0",
             "repo": "dreamzero",
-            "stars": 2790,
+            "stars": 2799,
             "topics": []
           },
           "first_seen": "2026-08-28T14:29:44.826Z"
@@ -1790,7 +1790,7 @@
             "open_issues": 21,
             "owner": "NVIDIA",
             "repo": "DreamDojo",
-            "stars": 1133,
+            "stars": 1136,
             "topics": []
           },
           "first_seen": "2026-08-28T14:29:44.826Z"
@@ -1985,7 +1985,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-12-01T19:43:00.053Z",
+    "last_updated": "2026-12-03T00:50:51.901Z",
     "original_repository_info": {
       "archived": false,
       "description": "A Curated List of Awesome Video World Models with AR Diffusion: Covering Algorithms, Applications, and Infrastructure, Aimed at Serving as a Comprehensive Resource for Researchers, Practitioners, and Enthusiasts.",
@@ -1997,7 +1997,7 @@
       "open_issues": 2,
       "owner": "gracezhao1997",
       "repo": "Awesome-Video-World-Models-with-AR-Diffusion",
-      "stars": 721,
+      "stars": 722,
       "topics": [
         "ar-diffusion",
         "autoregressive",
